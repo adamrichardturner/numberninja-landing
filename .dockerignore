@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.git
+.github
+.env*
+.vercel
+*.md
+.DS_Store
+*.tsbuildinfo
+Dockerfile
+.dockerignore
